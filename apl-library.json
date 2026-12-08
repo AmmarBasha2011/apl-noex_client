@@ -1,0 +1,20 @@
+{
+  "name": "noex_client",
+  "package": "noex-client",
+  "version": "1.0.0",
+  "title": "مكتبة noex_client — مكتبة noex_client للغة APL للغة APL",
+  "description": "مكتبة noex_client للغة APL. كلمات عربية للغة APL تلف حزمة noex_client.",
+  "entry": "noex_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "noex-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "noex_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-noex_client"
+}
